@@ -22,4 +22,4 @@ Opção 1 — Neo4j Browser
 Opção 2 — cypher-shell
 ```sh
 cat [all.cypher](http://_vscodecontentref_/2) | cypher-shell -u <username> -p <password>
-#
+#aa
